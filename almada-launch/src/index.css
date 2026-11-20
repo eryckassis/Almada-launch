@@ -1,0 +1,100 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Almada";
+  src: url("/fonts/almadaFont.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Almada", sans-serif;
+
+  /* Breakpoints da referência: 810 px e 1200 px */
+  --breakpoint-compact: 50.625rem;
+  --breakpoint-wide: 75rem;
+
+  /* Typography */
+  --text-brand: 1.5625rem;
+  --text-brand--line-height: 1.2;
+
+  --text-display: 6.125rem;
+  --text-display--line-height: 0.8;
+  --text-display--letter-spacing: 0em;
+
+  --text-display-fit: calc((100vw - 2.5rem) * 0.1433);
+  --text-display-fit--line-height: 0.8;
+  --text-display-fit--letter-spacing: 0em;
+
+  --text-countdown: 2.5rem;
+  --text-countdown--line-height: 1.2;
+  --text-countdown--letter-spacing: 0em;
+
+  --text-countdown-mobile: 1.875rem;
+  --text-countdown-mobile--line-height: 1.2;
+  --text-countdown-mobile--letter-spacing: 0em;
+
+  /* Colors */
+  --color-canvas: #ffffff;
+  --color-ink: #000000;
+  --color-muted: #8c8c8c;
+  --color-separator: #333333;
+  --color-surface: #eeeeee;
+  --color-inverse: #ffffff;
+
+  /* Layout */
+  --spacing-gutter: 1.25rem;
+  --spacing-section: 3.125rem;
+  --spacing-launch-mobile: 2.1875rem;
+  --spacing-launch-tight: 0.6875rem;
+
+  /* Gallery */
+  --spacing-gallery-gap: 0.625rem;
+  --spacing-gallery-mobile: 27.875rem;
+  --aspect-editorial: 0.680851;
+  --radius-card: 0px;
+
+  /* Countdown */
+  --spacing-countdown-gap: 1.1875rem;
+  --spacing-countdown-unit: 2.625rem;
+
+  /* Form and social badges */
+  --container-notify: 21.875rem;
+  --spacing-notify-button: 7.75rem;
+  --spacing-social-badge: 1.875rem;
+}
+
+@layer base {
+  :root {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: var(--color-canvas);
+    color-scheme: light;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+  }
+
+  #root {
+    min-height: 100svh;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ink);
+    outline-offset: 4px;
+  }
+}
+
+@media (hover: hover) and (pointer: fine) {
+  [data-image-hover-enabled="true"]
+    [data-hover-image]:not([data-hover-failed="true"]) {
+    cursor: none;
+  }
+}
